@@ -1,5 +1,4 @@
-# dhruvgupta0131-ops.github.io
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="UTF-8">
